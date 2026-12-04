@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Azran Azhim, PhD | Biomedical Engineering · Ultrasound, Biosignals &amp; Bioscaffolds</title>
+<meta name="description" content="Azran Azhim, PhD (Med.Sci.), Dr.Eng. — Associate Professor at NIT (KOSEN) Kitakyushu College, Japan. Carotid Doppler ultrasound, biosignal processing, explainable AI and ultrasonic decellularization of bioscaffolds.">
+<meta property="og:title" content="Azran Azhim, PhD — Biomedical Engineering">
+<meta property="og:description" content="Ultrasound engineering for vascular health and regenerative medicine.">
+<meta property="og:type" content="profile">
+<link rel="canonical" href="https://azranazhim.github.io/">
+<style>
+  :root{
+    --ink:#16202c; --muted:#5a6675; --line:#e3e7ec; --bg:#ffffff; --soft:#f5f7f9;
+    --accent:#0f5e7a; --accent-soft:#e6f1f5;
+    --maxw:960px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,"Hiragino Sans","Noto Sans JP",Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;font-size:16.5px}
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+
+  /* nav */
+  nav{position:sticky;top:0;background:rgba(255,255,255,.95);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);z-index:10}
+  nav .wrap{display:flex;gap:22px;align-items:center;height:52px;overflow-x:auto;white-space:nowrap}
+  nav .brand{font-weight:600;color:var(--ink);margin-right:auto}
+  nav a.link{color:var(--muted);font-size:14.5px}
+
+  /* hero */
+  header.hero{padding:56px 0 36px;border-bottom:1px solid var(--line)}
+  .hero-grid{display:grid;grid-template-columns:150px 1fr;gap:32px;align-items:center}
+  .photo{width:150px;height:150px;border-radius:50%;overflow:hidden;background:var(--accent-soft);display:flex;align-items:center;justify-content:center;font-size:46px;font-weight:600;color:var(--accent);border:1px solid var(--line)}
+  .photo img{width:100%;height:100%;object-fit:cover;display:block}
+  h1{font-size:34px;line-height:1.2;margin:0 0 6px;letter-spacing:-.01em}
+  .degrees{color:var(--muted);font-size:15px;margin:0 0 10px}
+  .role{margin:0 0 14px;font-size:16.5px}
+  .tagline{font-size:18px;color:var(--accent);margin:0 0 18px;font-weight:500}
+  .profiles{display:flex;flex-wrap:wrap;gap:8px}
+  .profiles a{border:1px solid var(--line);border-radius:999px;padding:5px 13px;font-size:14px;color:var(--ink);background:#fff}
+  .profiles a:hover{border-color:var(--accent);color:var(--accent);text-decoration:none}
+
+  /* sections */
+  section{padding:44px 0;border-bottom:1px solid var(--line)}
+  h2{font-size:22px;margin:0 0 18px;letter-spacing:-.005em}
+  h3{font-size:17px;margin:0 0 6px}
+  p{margin:0 0 12px}
+  .lead{font-size:17.5px;max-width:760px}
+
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:14px;margin-top:22px}
+  .stat{background:var(--soft);border-radius:10px;padding:16px 16px 14px}
+  .stat b{display:block;font-size:26px;line-height:1.1;color:var(--accent)}
+  .stat span{font-size:13.5px;color:var(--muted)}
+  .note{font-size:13px;color:var(--muted);margin-top:10px}
+
+  .pillars{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+  .card{border:1px solid var(--line);border-radius:12px;padding:20px 22px;background:#fff}
+  .card .kicker{font-size:12.5px;text-transform:uppercase;letter-spacing:.08em;color:var(--accent);font-weight:600;margin-bottom:6px}
+  .card ul{margin:8px 0 0;padding-left:18px}
+  .card li{margin-bottom:4px}
+
+  ol.pubs{padding-left:20px;margin:0}
+  ol.pubs li{margin-bottom:12px}
+  .pubs .t{font-weight:600}
+  .pubs .v{color:var(--muted);font-size:15px}
+  .tag{display:inline-block;font-size:12px;background:var(--accent-soft);color:var(--accent);border-radius:4px;padding:0 6px;margin-left:4px;vertical-align:1px}
+
+  table{width:100%;border-collapse:collapse;font-size:15px}
+  th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{font-size:13px;color:var(--muted);font-weight:600}
+  td.n{white-space:nowrap;text-align:right}
+
+  .timeline{list-style:none;margin:0;padding:0}
+  .timeline li{display:grid;grid-template-columns:130px 1fr;gap:16px;padding:9px 0;border-bottom:1px dashed var(--line)}
+  .timeline li:last-child{border-bottom:0}
+  .timeline .yr{color:var(--muted);font-size:14.5px}
+
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+  ul.plain{margin:0;padding-left:18px}
+  ul.plain li{margin-bottom:6px}
+
+  .flow{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:22px;counter-reset:s}
+  .step{position:relative;background:var(--soft);border-radius:10px;padding:14px 14px 12px}
+  .step b{display:inline-flex;width:24px;height:24px;border-radius:50%;background:var(--accent);color:#fff;font-size:13px;align-items:center;justify-content:center;margin-bottom:6px}
+  .step h4{margin:0 0 4px;font-size:15px}
+  .step p{margin:0;font-size:13.5px;color:var(--muted);line-height:1.45}
+  .step:not(:last-child)::after{content:"→";position:absolute;right:-10px;top:50%;transform:translateY(-50%);color:var(--accent);font-weight:700;z-index:1}
+  @media (max-width:720px){.flow{grid-template-columns:1fr}.step:not(:last-child)::after{content:"↓";right:auto;left:50%;top:auto;bottom:-14px;transform:translateX(-50%)}}
+  .cta{background:var(--accent-soft);border-radius:14px;padding:26px 28px}
+  footer{padding:26px 0 40px;color:var(--muted);font-size:13.5px}
+
+  @media (max-width:720px){
+    .hero-grid{grid-template-columns:1fr;text-align:left}
+    .photo{width:110px;height:110px;font-size:36px}
+    h1{font-size:28px}
+    .pillars,.two{grid-template-columns:1fr}
+    .timeline li{grid-template-columns:1fr;gap:2px}
+  }
+  @media print{nav{display:none}section{page-break-inside:avoid}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <span class="brand">Azran Azhim</span>
+    <a class="link" href="#highlight">Featured</a>
+    <a class="link" href="#research">Research</a>
+    <a class="link" href="#news">News</a>
+    <a class="link" href="#publications">Publications</a>
+    <a class="link" href="#funding">Grants &amp; patents</a>
+    <a class="link" href="#career">Career</a>
+    <a class="link" href="#awards">Awards</a>
+    <a class="link" href="#contact">Contact</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div class="photo" id="photo">AA</div>
+    <div>
+      <h1>Azran Azhim</h1>
+      <p class="degrees">PhD (Medical Sciences), The University of Tokyo · Dr.Eng., Tokushima University</p>
+      <p class="role">Associate Professor, Department of Production Design Engineering (Information Systems Course)<br>National Institute of Technology (KOSEN), Kitakyushu College, Japan</p>
+      <p class="tagline">Ultrasound engineering for vascular health and regenerative medicine</p>
+      <div class="profiles">
+        <a href="https://scholar.google.com/citations?user=ga408IYAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
+        <a href="https://orcid.org/0009-0007-8625-7681" target="_blank" rel="noopener">ORCID</a>
+        <a href="https://www.researchgate.net/profile/Azran-Azhim" target="_blank" rel="noopener">ResearchGate</a>
+        <a href="https://researchmap.jp/azran_1978" target="_blank" rel="noopener">researchmap</a>
+        <a href="https://www.linkedin.com/in/azran-azhim-03b891351/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:azran2020@gmail.com">Email</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<section id="about">
+  <div class="wrap">
+    <h2>About</h2>
+    <p class="lead">I am a biomedical engineer with more than 20 years of experience in academia, research and medical device development in Japan and Malaysia. My work connects ultrasound engineering, physiological signal processing and explainable AI to two problems: detecting vascular ageing early with low-cost, non-invasive measurements, and engineering tissue scaffolds for regenerative medicine.</p>
+    <p>Before joining NIT Kitakyushu in 2026, I was Assistant Professor at Tokyo Denki University, Senior Lecturer at Universiti Teknologi Malaysia (MJIIT), and for nine years Associate Professor at the International Islamic University Malaysia, where I led nationally funded research, supervised postgraduate students and served as Deputy Dean of the Centre for Postgraduate Studies. I teach and supervise in English and Japanese.</p>
+
+    <div class="stats">
+      <div class="stat"><b>27</b><span>refereed journal papers</span></div>
+      <div class="stat"><b>50+</b><span>international conference papers</span></div>
+      <div class="stat"><b>8</b><span>books &amp; book chapters</span></div>
+      <div class="stat"><b>3</b><span>granted patents (Malaysia)</span></div>
+      <div class="stat"><b>RM&nbsp;4.2M+</b><span>research grants led or coordinated</span></div>
+      <div class="stat"><b>h&#8209;18</b><span>~970 citations (Google Scholar)</span></div>
+    </div>
+    <p class="note">Citation figures as of December 2026; see Google Scholar for current values.</p>
+  </div>
+</section>
+
+<section id="highlight">
+  <div class="wrap">
+    <div class="kicker" style="font-size:12.5px;text-transform:uppercase;letter-spacing:.08em;color:var(--accent);font-weight:600;margin-bottom:6px">Featured project</div>
+    <h2 style="margin-bottom:8px">Explainable AI for vascular ageing from carotid Doppler waveforms</h2>
+    <p class="lead">Cardiovascular disease is a leading cause of death worldwide, and arteries age long before symptoms appear. Carotid Doppler ultrasound can measure blood flow non-invasively and cheaply, but most AI models built on such data are “black boxes” that clinicians cannot trust. I combine hemodynamic waveform biomarkers with explainable AI so that every prediction can be traced back to physiology.</p>
+
+    <div class="flow">
+      <div class="step"><b>1</b><h4>Measure</h4><p>Portable Doppler records the carotid blood-flow velocity waveform</p></div>
+      <div class="step"><b>2</b><h4>Process</h4><p>Envelope detection, smoothing and beat normalization</p></div>
+      <div class="step"><b>3</b><h4>Extract</h4><p>Hemodynamic biomarkers: VRI, VEI, RI, PSV, EDV and more</p></div>
+      <div class="step"><b>4</b><h4>Explain</h4><p>Machine learning (Random Forest, XGBoost) with SHAP attribution</p></div>
+      <div class="step"><b>5</b><h4>Assess</h4><p>Vascular age and early risk, with interpretable reasons</p></div>
+    </div>
+
+    <div class="two" style="margin-top:24px">
+      <div>
+        <h3>What we have found</h3>
+        <ul class="plain">
+          <li>Waveform-shape indices (VRI, VEI and RI) rank among the strongest contributors to vascular-age prediction in SHAP analysis.</li>
+          <li>Reference carotid waveform data from more than 200 healthy adults, collected with our own portable wireless Doppler system.</li>
+          <li>Results published at BMEiCON, ICBIP and IEEE IICAIET (2026), with preprints on medRxiv and Research Square.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Why it matters</h3>
+        <ul class="plain">
+          <li><b>Early risk detection</b> in routine health check-ups</li>
+          <li><b>Personalized prevention</b> for lifestyle-related disease</li>
+          <li><b>Home and community monitoring</b> with low-cost devices</li>
+          <li><b>Trust</b> between clinicians, patients and AI</li>
+        </ul>
+      </div>
+    </div>
+    <p style="margin-top:14px"><b>Next:</b> multi-centre data, testing how stable AI explanations are on small clinical datasets, and a wrist-worn radial-artery monitor.</p>
+  </div>
+</section>
+
+<section id="research">
+  <div class="wrap">
+    <h2>Research</h2>
+    <div class="pillars">
+      <div class="card">
+        <div class="kicker">Pillar 1 · Current focus</div>
+        <h3>Carotid Doppler hemodynamics &amp; vascular ageing</h3>
+        <p>Portable continuous-wave Doppler systems and interpretable machine learning that turn carotid blood-flow velocity waveforms into physiologically meaningful biomarkers of vascular age and cardiovascular risk.</p>
+        <ul>
+          <li>Waveform feature engineering and vascular-age regression</li>
+          <li>Explainable AI (SHAP and related methods) tied to physiology</li>
+          <li>Measurement repeatability and operator variability</li>
+          <li>Toward wearable radial-artery and low-cost screening devices</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="kicker">Pillar 2 · Track record</div>
+        <h3>Ultrasonic decellularization &amp; bioscaffolds</h3>
+        <p>A closed-system sonication method that removes cells from native tissue while preserving the extracellular matrix, producing scaffolds for vascular and orthopaedic tissue engineering. Protected by three granted Malaysian patents.</p>
+        <ul>
+          <li>Aortic, meniscal and cartilage scaffolds</li>
+          <li>Prototype systems developed with industry (Sonictron)</li>
+          <li>Histology, biomechanics, recellularization and in vivo response</li>
+          <li>Small-diameter vascular graft fabrication</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:20px;background:var(--soft);border-color:transparent">
+      <div class="kicker">Where the two pillars meet · Next 5 years</div>
+      <h3>Data-driven design of ultrasonic decellularization</h3>
+      <p style="margin:0">Decellularization is still tuned by trial and error. I am building a dataset that links processing conditions (frequency, acoustic intensity, detergent, temperature, time, perfusion) to scaffold properties (residual DNA, ECM content, mechanics, cell compatibility). Bayesian optimization will find good conditions with fewer experiments, and SHAP will explain <i>which</i> condition controls <i>which</i> property. The target application is small-diameter vascular grafts, with flow inside the bioreactor evaluated by our own Doppler system — bringing materials, measurement and explainable AI into one workflow.</p>
+    </div>
+  </div>
+</section>
+
+<section id="news">
+  <div class="wrap">
+    <h2>News</h2>
+    <ul class="timeline">
+      <li><span class="yr">Dec 2026</span><span>IEEE IICAIET 2026 paper on interpretable AI for vascular health is published (<a href="https://doi.org/10.1109/IICAIET70567.2026.11805746" target="_blank" rel="noopener">DOI</a>).</span></li>
+      <li><span class="yr">Nov 2026</span><span>BMEiCON 2026 paper on AI-based vascular age regression is published (<a href="https://doi.org/10.1109/BMEiCON70815.2026.11772988" target="_blank" rel="noopener">DOI</a>).</span></li>
+      <li><span class="yr">Aug 2026</span><span>Preprint on the velocity reflection index and chronological age posted on medRxiv (<a href="https://doi.org/10.64898/2026.08.22.26361087" target="_blank" rel="noopener">DOI</a>).</span></li>
+      <li><span class="yr">May 2026</span><span>Joined NIT (KOSEN) Kitakyushu College as Associate Professor.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="publications">
+  <div class="wrap">
+    <h2>Selected publications</h2>
+    <ol class="pubs">
+      <li><span class="t">AI-based vascular age regression using carotid Doppler hemodynamic features.</span><br>
+        <span class="v">A. Azhim. Proc. 18th Biomedical Engineering International Conference (BMEiCON), 2026, pp. 1–5.</span>
+        <a href="https://doi.org/10.1109/BMEiCON70815.2026.11772988" target="_blank" rel="noopener">DOI</a><span class="tag">2026</span></li>
+      <li><span class="t">Interpretable AI framework for vascular health assessment using physiological waveform biomarkers.</span><br>
+        <span class="v">A. Azhim, J. Matsukubo. Proc. IEEE IICAIET, 2026, pp. 139–143.</span>
+        <a href="https://doi.org/10.1109/IICAIET70567.2026.11805746" target="_blank" rel="noopener">DOI</a><span class="tag">2026</span></li>
+      <li><span class="t">Development of decellularized meniscus using closed sonication treatment system: potential scaffolds for orthopedics tissue engineering applications.</span><br>
+        <span class="v">F. Yusof, M. Sha'ban, A. Azhim. International Journal of Nanomedicine, 14:5491–5502, 2019.</span>
+        <a href="https://doi.org/10.2147/IJN.S207270" target="_blank" rel="noopener">DOI</a></li>
+      <li><span class="t">Characterization and in vivo study of decellularized aortic scaffolds using closed sonication system.</span><br>
+        <span class="v">A. Hazwani, M. Sha'ban, A. Azhim. Organogenesis, 15(4):120–136, 2019.</span>
+        <a href="https://doi.org/10.1080/15476278.2019.1656997" target="_blank" rel="noopener">DOI</a></li>
+      <li><span class="t">Decellularization of aorta tissue using sonication treatment as potential scaffold for vascular tissue engineering.</span><br>
+        <span class="v">N. Syazwani, A. Azhim, Y. Morimoto, K.S. Furukawa, T. Ushida. Journal of Medical and Biological Engineering, 35(2):258–269, 2015.</span>
+        <a href="https://doi.org/10.1007/s40846-015-0028-5" target="_blank" rel="noopener">DOI</a></li>
+      <li><span class="t">The use of sonication treatment to decellularize aortic tissues for preparation of bioscaffolds.</span><br>
+        <span class="v">A. Azhim, N. Syazwani, Y. Morimoto, K.S. Furukawa, T. Ushida. Journal of Biomaterials Applications, 29(1):130–141, 2014.</span>
+        <a href="https://doi.org/10.1177/0885328213517579" target="_blank" rel="noopener">DOI</a></li>
+      <li><span class="t">Evaluation of blood flow velocity envelope in common carotid artery for reference data.</span><br>
+        <span class="v">A. Azhim, A. Ueno, M. Tanaka, M. Akutagawa, Y. Kinouchi. Biomedical Signal Processing and Control, 6(2):209–215, 2011.</span>
+        <a href="https://doi.org/10.1016/j.bspc.2010.11.002" target="_blank" rel="noopener">DOI</a></li>
+      <li><span class="t">Role of exosomes as a proinflammatory mediator in the development of EBV-associated lymphoma.</span><br>
+        <span class="v">H. Higuchi, …, A. Azhim, …, A. Kotani. Blood, 131(23):2552–2567, 2018.</span>
+        <a href="https://doi.org/10.1182/blood-2017-07-794529" target="_blank" rel="noopener">DOI</a></li>
+    </ol>
+    <p style="margin-top:16px">Full list: <a href="https://scholar.google.com/citations?user=ga408IYAAAAJ" target="_blank" rel="noopener">Google Scholar</a> · <a href="https://orcid.org/0009-0007-8625-7681" target="_blank" rel="noopener">ORCID</a> · <a href="https://researchmap.jp/azran_1978" target="_blank" rel="noopener">researchmap</a></p>
+  </div>
+</section>
+
+<section id="funding">
+  <div class="wrap">
+    <h2>Grants &amp; patents</h2>
+    <h3 style="margin-bottom:10px">Selected grants as Project Leader (PI)</h3>
+    <table>
+      <thead><tr><th>Project</th><th>Funder · scheme</th><th>Period</th><th style="text-align:right">Amount</th></tr></thead>
+      <tbody>
+        <tr><td>Cartilage tissue engineering as a new preventive strategy and treatment modality for degenerative joint disease</td><td>Ministry of Higher Education Malaysia · TRGS</td><td>2016–2019</td><td class="n">RM 729,400</td></tr>
+        <tr><td>Development of advanced sonication decellularization prototype to engineer bioscaffolds</td><td>MOSTI Malaysia · ICF</td><td>2019–2022</td><td class="n">RM 407,000</td></tr>
+        <tr><td>Development of sonication decellularization prototype to engineer bioscaffolds for regenerative medicine</td><td>Ministry of Higher Education Malaysia · PRGS</td><td>2016–2018</td><td class="n">RM 216,000</td></tr>
+        <tr><td>Biomechanical properties of decellularized tissue scaffolds for cardiovascular tissue engineering</td><td>Ministry of Higher Education Malaysia · FRGS</td><td>2015–2017</td><td class="n">RM 132,000</td></tr>
+        <tr><td>Histological properties of recellularized bioscaffolds for vessel regenerative application</td><td>Ministry of Higher Education Malaysia · FRGS</td><td>2017–2019</td><td class="n">RM 92,000</td></tr>
+      </tbody>
+    </table>
+    <p class="note">Total research funding led or coordinated in Malaysia, 2012–2022: more than RM 4.2 million, including coordination of the Bio-iST i-Kohza research laboratory at UTM MJIIT.</p>
+
+    <h3 style="margin:26px 0 10px">Patents</h3>
+    <ul class="plain">
+      <li>Apparatus and method for controlled decellularization of biological tissue — <b>MY197831A</b> (granted 2023)</li>
+      <li>Improvement in method and apparatus for decellularizing biological tissue — <b>MY187772A</b> (granted 2021)</li>
+      <li>A topical composition to prevent feather-picking in birds — <b>MY179166A</b> (granted 2020)</li>
+      <li>Preparation method of living tissue — Japanese patent application <a href="https://www.j-platpat.inpit.go.jp/c1801/PU/JP-2011-041716/11/ja" target="_blank" rel="noopener">JP2011-041716</a> (filed 2011)</li>
+    </ul>
+  </div>
+</section>
+
+<section id="career">
+  <div class="wrap">
+    <div class="two">
+      <div>
+        <h2>Career</h2>
+        <ul class="timeline">
+          <li><span class="yr">2026 – present</span><span><b>Associate Professor</b>, NIT (KOSEN) Kitakyushu College, Japan</span></li>
+          <li><span class="yr">2015 – 2024</span><span><b>Associate Professor</b>, International Islamic University Malaysia — Kulliyyahs of Science, Allied Health Sciences and Engineering; Deputy Dean, Centre for Postgraduate Studies (2018)</span></li>
+          <li><span class="yr">2012 – 2015</span><span><b>Senior Lecturer</b>, Universiti Teknologi Malaysia, Malaysia-Japan International Institute of Technology (MJIIT)</span></li>
+          <li><span class="yr">2008 – 2012</span><span><b>Assistant Professor</b>, Tokyo Denki University, Frontier Research and Development Center</span></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Education</h2>
+        <ul class="timeline">
+          <li><span class="yr">2014</span><span><b>PhD (Medical Sciences)</b>, The University of Tokyo</span></li>
+          <li><span class="yr">2008</span><span><b>Dr.Eng.</b>, Tokushima University</span></li>
+          <li><span class="yr">2005</span><span><b>M.Eng.</b>, Electrical &amp; Electronic Engineering, Tokushima University</span></li>
+          <li><span class="yr">2003</span><span><b>B.Eng.</b>, Electrical &amp; Electronic Engineering, Tokushima University</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="awards">
+  <div class="wrap">
+    <h2>Selected awards</h2>
+    <ul class="plain">
+      <li>Top 30 Contributors to IIUM Research Performance (2024)</li>
+      <li>High Impact Responsible Innovation Award, IIUM (2021, 2024) · High Impact Responsible Research Award, IIUM (2022)</li>
+      <li>Highest Citation in Indexed Journal Award (2020) and Best Journal Article Award, High Impact (2019), Kulliyyah of Allied Health Sciences, IIUM</li>
+      <li>Silver Medal, 30th International Invention, Innovation and Technology Exhibition (ITEX), 2019</li>
+      <li>Most Productive Researcher Award (Science &amp; Technology), IIUM (2017)</li>
+      <li>Takeda Young Entrepreneurship Award, The Takeda Foundation, Japan (2014)</li>
+      <li>Young Investigator Award, SICE Symposium on Biological and Physiological Engineering (2008)</li>
+      <li>Outstanding Paper Award, ICBPE (2006) · IEEE Best Presentation Award, Shikoku Section (2006)</li>
+    </ul>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="cta">
+      <h2 style="margin-bottom:10px">Collaboration &amp; contact</h2>
+      <p>I welcome collaboration on digital health, vascular screening, medical AI and tissue engineering — including joint projects, visiting research and postgraduate supervision, particularly with universities and research institutes in Japan, Southeast Asia and the GCC.</p>
+      <p style="margin:0"><b>Email:</b> <a href="mailto:azran2020@gmail.com">azran2020@gmail.com</a> · Kitakyushu, Fukuoka, Japan</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Azran Azhim · Last updated December 2026</div>
+</footer>
+
+<script>
+  // Shows photo.jpg if it exists in the repository; otherwise keeps the initials.
+  (function(){
+    var img = new Image();
+    img.alt = "Azran Azhim";
+    img.onload = function(){ var p=document.getElementById('photo'); p.textContent=''; p.appendChild(img); };
+    img.src = "photo.jpg";
+  })();
+</script>
+</body>
+</html>
